@@ -1,0 +1,130 @@
+[2026.12.19-07.31.01:174][  6]LogTemp: Display: CROWN_TEST PASS: Opening portrait isolates the Warden from the inactive play spaces
+[2026.12.19-07.31.01:530][  6]LogTemp: Display: CROWN_TEST PASS: Run begins at party selection, before combat
+[2026.12.19-07.31.01:530][  6]LogTemp: Display: CROWN_TEST PASS: Two companion slots plus fixed commander
+[2026.12.19-07.31.01:530][  6]LogTemp: Display: CROWN_TEST PASS: Choosing a class fills selected companion slot
+[2026.12.19-07.31.01:530][  6]LogTemp: Display: CROWN_TEST PASS: Party selection displays the chosen class with its presentation pose
+[2026.12.19-07.31.01:530][  6]LogTemp: Display: CROWN_TEST PASS: Invalid party classes rejected
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Expedition has exactly three members
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Commander has matching clips for all three sword swings
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Expedition enables the crypt and keeps its exit dormant
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: The crypt has two vaulted thresholds
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Dungeon view starts above and behind the commander with room for the party
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Only the intervening arch cuts away when crossing the first door
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Dungeon camera retracts at the crypt wall and retains its elevated view
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Starter companions have identities and no recruitment charge
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Launch cannot duplicate party members
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Dungeon encounters and exactly two defensive structures exist
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Final dungeon encounter is the Pale Regent
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Ordinary dungeon enemies are basic kobolds
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Four runtime pixel sprites exist in separate tavern room
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Cannot recruit in dungeon
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Cannot skip the Regent through direct exit transition
+[2026.12.19-07.31.01:532][  6]LogTemp: Display: CROWN_TEST PASS: Exit interaction stays locked while the Regent lives
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Kobold actually chases through Unreal collision world
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Kobold connects real melee damage after chase
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Kobold attack has a visible, non-instant windup
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Attack telegraph appears during windup
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Moving out of attack radius dodges the strike
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Attack telegraph clears after impact
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Kobold pursues through doorway rather than dropping aggro at room boundary
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: Attack through an open doorway still hits
+[2026.12.19-07.31.01:534][  6]LogTemp: Display: CROWN_TEST PASS: A room wall blocks melee damage
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Kobolds can target companions instead of only commander
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Kobold damage applies to companion health
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Tank draws nearby dungeon attacks
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Dungeon companion death is permanent
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Dead companion cannot be targeted
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Regent defeat unlocks dungeon exit
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Cleared exit returns to fortress
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Only surviving companions join city reserve
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Surviving dungeon member can deploy to city defense
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Surviving companion retains wounds after transfer
+[2026.12.19-07.31.01:536][  6]LogTemp: Display: CROWN_TEST PASS: Returning to city does not revive fallen companion
+[2026.12.19-07.31.01:538][  6]LogTemp: Display: CROWN_TEST PASS: Companion follows the commander trail
+[2026.12.19-07.31.01:539][  6]LogTemp: Display: CROWN_TEST PASS: Regent swipe can damage all three nearby party members
+[2026.12.19-07.31.01:539][  6]LogTemp: Display: CROWN_TEST PASS: Regent speeds up below half health
+[2026.12.19-07.31.01:539][  6]LogTemp: Display: CROWN_TEST PASS: Textured imported character and monster skeletal meshes are loaded
+[2026.12.19-07.31.01:539][  6]LogTemp: Display: CROWN_TEST PASS: Character meshes have skeletons and live animation instances
+[2026.12.19-07.31.01:540][  6]LogTemp: Display: CROWN_TEST PASS: Dungeon mage uses the installed Paragon Chronos skin
+[2026.12.19-07.31.01:540][  6]LogTemp: Display: CROWN_TEST PASS: Dungeon fighter uses the installed Paragon Dragonlord skin
+[2026.12.19-07.31.01:541][  6]LogTemp: Display: CROWN_TEST PASS: Mage and fighter have compatible Paragon idle, movement and combat clips
+[2026.12.19-07.31.01:541][  6]LogTemp: Display: CROWN_TEST PASS: Mage attack cooldown plays the Paragon casting animation
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: The tavern frames four characters with the battleground hidden
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Tavern mage and fighter show the same Paragon skins as dungeon companions
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Tavern remains a physically separate room
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Inspect before hiring; selection does not spend
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Selected archer hired with shared crystals
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Unaffordable hire is rejected
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Wave start blocked inside tavern
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Leaving tavern restores strategy camera
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Closing the tavern restores the causeway and hides the interior
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Only frontier tower and six-position main wall are fixed sites
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Frontier tower stands toward the northern attackers
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Reserve archer deploys into selected tower
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Mixed ranged classes share a tower
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Cannon occupies third tower slot
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Full tower rejects cannon without charge
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Dragging between structures preserves health and transfers membership
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Remaining garrison positions stay distinct
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Outside-field drop preserves the reserve
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Melee drop cannot overlap tower footprint
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Fighter deploys on an arbitrary clicked field cell
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Tower mage and ground fighter retain their dungeon Paragon skins
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Ground placement snaps to a 140cm block
+[2026.12.19-07.31.01:542][  6]LogTemp: Display: CROWN_TEST PASS: Occupied ground cell rejects a second unit
+[2026.12.19-07.31.01:543][  6]LogTemp: Display: CROWN_TEST PASS: Tank can deploy to a separate free cell
+[2026.12.19-07.31.01:543][  6]LogTemp: Display: CROWN_TEST PASS: Ground drag moves a living defender without healing or duplicating identity
+[2026.12.19-07.31.01:543][  6]LogTemp: Display: CROWN_TEST PASS: Invalid reposition leaves original placement intact
+[2026.12.19-07.31.01:543][  6]LogTemp: Display: CROWN_TEST PASS: Pressing a reserve card starts drag preview
+[2026.12.19-07.31.01:543][  6]LogTemp: Display: CROWN_TEST PASS: Cancellation clears preview and movement state
+[2026.12.19-07.31.01:543][  6]LogTemp: Display: CROWN_TEST PASS: Shared crystal reinforcement works with mixed garrison
+[2026.12.19-07.31.01:544][  6]LogTemp: Display: CROWN_TEST PASS: Collapse kills the entire remaining garrison
+[2026.12.19-07.31.01:544][  6]LogTemp: Display: CROWN_TEST PASS: New crew rebuilds a collapsed defense
+[2026.12.19-07.31.01:544][  6]LogTemp: Display: CROWN_TEST PASS: City contact boundary follows the curved wall
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: First wave spawns a three-monster group in one update
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Group enters across the top edge rather than single file
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Wave troops use the same Barghest model as dungeon mobs
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Dungeon and wave mobs share their idle, run and bite animations
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Armored wave troops use Barghest while retaining their elite size and health
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Unblocked monster advances straight south with no lane funnel
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: New placement and repositioning locked during combat
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Freely placed fighter performs actual melee damage
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Free ground defender blocks and receives retaliation
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: A freely placed tank blocks three enemies; fourth passes
+[2026.12.19-07.31.01:545][  6]LogTemp: Display: CROWN_TEST PASS: Cannon splash damages grouped armored enemies
+[2026.12.19-07.31.01:547][  6]LogTemp: Display: CROWN_TEST PASS: Circular city can be inspected from overworld
+[2026.12.19-07.31.01:547][  6]LogTemp: Display: CROWN_TEST PASS: Overview blocks hidden combat
+[2026.12.19-07.31.01:549][  6]LogTemp: Display: CROWN_TEST PASS: Dodge spends resolve and opens an invulnerability window
+[2026.12.19-07.31.01:549][  6]LogTemp: Display: CROWN_TEST PASS: Dodge actually moves the commander using swept collision
+[2026.12.19-07.31.01:549][  6]LogTemp: Display: CROWN_TEST PASS: Dodge invulnerability rejects damage
+[2026.12.19-07.31.01:549][  6]LogTemp: Display: CROWN_TEST PASS: Insufficient resolve prevents another dodge
+[2026.12.19-07.31.01:551][  6]LogTemp: Display: CROWN_TEST PASS: Charged nova spends resolve once and starts cooldown
+[2026.12.19-07.31.01:551][  6]LogTemp: Display: CROWN_TEST PASS: Fully charged nova applies lethal area damage
+[2026.12.19-07.31.01:551][  6]LogTemp: Display: CROWN_TEST PASS: Repeated charge release cannot duplicate an ability
+[2026.12.19-07.31.01:552][  6]LogTemp: Display: CROWN_TEST PASS: Healing a healthy party does not waste a flask
+[2026.12.19-07.31.01:552][  6]LogTemp: Display: CROWN_TEST PASS: Dawnsap heals commander and living companions with one flask
+[2026.12.19-07.31.01:552][  6]LogTemp: Display: CROWN_TEST PASS: Flask cooldown prevents accidental repeat spending
+[2026.12.19-07.31.01:552][  6]LogTemp: Display: CROWN_TEST PASS: Dawnsap caps the Warden at maximum health
+[2026.12.19-07.31.01:552][  6]LogTemp: Display: CROWN_TEST PASS: Lethal damage clamps health to zero
+[2026.12.19-07.31.01:552][  6]LogTemp: Display: CROWN_TEST PASS: Healing cannot revive a fallen character
+[2026.12.19-07.31.01:554][  6]LogTemp: Display: CROWN_TEST PASS: Enemy spell bolt applies real collision-range damage
+[2026.12.19-07.31.01:555][  6]LogTemp: Display: CROWN_TEST PASS: Swept dodge cannot tunnel through a sanctuary wall
+[2026.12.19-07.31.01:557][  6]LogTemp: Display: CROWN_TEST PASS: Cinder Nova cannot damage enemies through solid stone
+[2026.12.19-07.31.01:558][  6]LogTemp: Display: CROWN_TEST PASS: Commander remains playable and recovers before the siege
+[2026.12.19-07.31.01:558][  6]LogTemp: Display: CROWN_TEST PASS: Commander can take real damage during the siege
+[2026.12.19-07.31.01:560][  6]LogTemp: Display: CROWN_TEST PASS: Directional dodge follows movement input while sword aim faces the enemy
+[2026.12.19-07.31.01:565][  6]LogTemp: Display: CROWN_TEST PASS: Three-member party can traverse dungeon and defeat the Regent using real combat
+[2026.12.19-07.31.01:567][  6]LogTemp: Display: CROWN_TEST PASS: Final assault fields three formations before the Pale Regent reinforcement
+[2026.12.19-07.31.01:567][  6]LogTemp: Display: CROWN_TEST PASS: The Pale Regent returns once and counts toward final assault victory
+[2026.12.19-07.31.01:567][  6]LogTemp: Display: CROWN_TEST PASS: Returned Regent marks its slam radius before damage
+[2026.12.19-07.31.01:567][  6]LogTemp: Display: CROWN_TEST PASS: Commander can evade the returned Regent's slam
+[2026.12.19-07.31.01:567][  6]LogTemp: Display: CROWN_TEST PASS: Banishing the Regent leaves the remaining raiders in play
+[2026.12.19-07.31.01:570][  6]LogTemp: Display: CROWN_TEST PASS: Four-class defense company fits dungeon resource budget
+[2026.12.19-07.31.01:573][  6]LogTemp: Display: CROWN_TEST PASS: Normal combat clears defense wave
+[2026.12.19-07.31.01:578][  6]LogTemp: Display: CROWN_TEST PASS: Normal combat clears defense wave
+[2026.12.19-07.31.01:591][  6]LogTemp: Display: CROWN_TEST PASS: Normal combat clears defense wave
+[2026.12.19-07.31.01:591][  6]LogTemp: Display: CROWN_TEST PASS: Full three-wave defense remains winnable
+[2026.12.19-07.31.01:592][  6]LogTemp: Display: CROWN_TEST PASS: Commander death ends expedition
+[2026.12.19-07.31.01:594][  6]LogTemp: Display: CROWN_TEST PASS: Gate destruction triggers defeat
+[2026.12.19-07.31.01:595][  6]LogTemp: Display: CROWN_TEST PASS: Restart resets roster and boss, then returns to party setup
+[2026.12.19-07.31.01:595][  6]LogTemp: Display: CROWN_TEST_RESULT checks=129 failures=0

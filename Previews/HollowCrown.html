@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hollow Crown · In-game previews</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0a1016;color:#f0ebdf;font:15px system-ui}main{width:min(96vw,1440px);padding:1.5rem 0}header,nav{display:flex;gap:.4rem 1rem;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font:normal clamp(18px,2vw,28px) Georgia,serif;text-transform:uppercase;letter-spacing:.16em;margin:0}small{color:#b5c2c7}img{display:block;width:100%;max-height:76vh;object-fit:contain;margin:1rem 0;border-block:1px solid #534836}button{border:none;background:none;padding:.4rem .3rem;color:#afbec6;font:inherit;cursor:pointer;border-bottom:1px solid transparent}button:hover,button[aria-current=true]{color:#f4d399;border-color:currentColor}
+</style>
+<main><header><h1>Hollow Crown</h1><small>Unreal Engine 5.8 · Mac · In-game captures</small></header>
+<img id="scene" src="title.png" alt="Opening scene"><nav aria-label="Preview scenes"></nav></main>
+<script>
+const scenes=[['title','Opening'],['party','Party'],['boss','Sunken Choir'],['tavern','Tavern'],['survey','Sanctuary'],['regent','Final siege']];
+let current=0;
+const nav=document.querySelector('nav'), image=document.querySelector('img');
+function show(i){current=(i+scenes.length)%scenes.length; const [src,caption]=scenes[current]; image.src=src+'.png';image.alt=caption;Array.from(nav.children).forEach((el,n)=>el.setAttribute('aria-current',String(n===current)))}
+scenes.forEach(([src,title],n)=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>show(n);nav.appendChild(b)});
+document.onkeydown=e=>{if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)};show(0)
+</script>
+</html>

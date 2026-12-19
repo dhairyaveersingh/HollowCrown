@@ -1,0 +1,4 @@
+Monastery Stone Floor by Amal Kumar / Poly Haven
+Source: https://polyhaven.com/a/monastery_stone_floor
+License: CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+Diffuse, DirectX normal and roughness maps downloaded at 1K.

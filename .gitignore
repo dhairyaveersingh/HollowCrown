@@ -1,0 +1,36 @@
+# Unreal outputs and local settings
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Packaged/
+/Saved/
+/Content/Collections/
+/Content/Developers/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+*.log
+*.sln
+*.suo
+*.xcodeproj/
+*.xcworkspace/
+.vs/
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+.env
+.env.*
+*.pem
+*.p12
+*.mobileprovision
+/Config/DefaultCrypto.ini
+/Config/DefaultEncryption.ini
+/Config/DefaultEditorPerProjectUserSettings.ini
+/Config/*/DataDrivenPlatformInfo.ini
+
+# Add these locally from your own Fab library
+/Content/Paragon*/
+/Content/QuadrapedCreatures/
+/Content/MedievalDungeon/
+/Content/SoulCave/
